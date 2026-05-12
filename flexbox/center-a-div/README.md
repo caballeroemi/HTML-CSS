@@ -21,7 +21,7 @@ project-folder/
 
 ![Project Screenshot](./img1.jpg)
 💡 What I Learned
-
+****
 Through this project I practiced:
 
 Creating layouts with Flexbox
